@@ -38,7 +38,7 @@
     "@evilmartians/lefthook": "2.2.4",
     "@jest/globals": "30.5.2",
     "jest": "30.5.2",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "webpack": "5.113.0"
   },
   "engines": {
